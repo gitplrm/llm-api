@@ -1,0 +1,8 @@
+fastapi==0.165.0
+groq==1.7.0
+pydantic==2.14.4
+pydantic-settings==2.16.3
+pydantic_core==2.50.5
+slowapi==0.1.10
+tenacity==9.2.1
+uvicorn==0.55.0

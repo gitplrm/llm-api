@@ -1,0 +1,10 @@
+.venv/
+.env
+.git/
+logs/
+__pycache__/
+*.pyc
+tests/
+erro.txt
+README.md
+README_CONTENT/
